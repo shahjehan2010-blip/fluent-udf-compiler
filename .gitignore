@@ -1,0 +1,18 @@
+# Compiled Fluent UDF output
+libudf/
+libudf_*/
+*.dll
+*.lib
+*.obj
+
+# Fluent temporary / log files
+_compile_*.jou
+_compile_*.log
+*.trn
+cleanup-fluent-*.bat
+fluent-*-error.log
+_verify_test/
+
+# Python
+__pycache__/
+*.py[cod]
